@@ -1,0 +1,2150 @@
+[
+  {
+    "barcode": "8901234567890",
+    "name": "Crocin 500mg",
+    "manufacturer": "GSK",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567891",
+    "name": "Dolo 650",
+    "manufacturer": "Micro Labs",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567892",
+    "name": "Combiflam",
+    "manufacturer": "Sanofi",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567893",
+    "name": "Zincovit",
+    "manufacturer": "Apex Laboratories",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567894",
+    "name": "Pan 40",
+    "manufacturer": "Alkem",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567895",
+    "name": "Pantop 40",
+    "manufacturer": "Aristo",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567896",
+    "name": "Allegra 120mg",
+    "manufacturer": "Sanofi",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567897",
+    "name": "Montair LC",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567898",
+    "name": "Cetirizine 10mg",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567899",
+    "name": "Azithromycin 500mg",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567900",
+    "name": "Amoxicillin 500mg",
+    "manufacturer": "GSK",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234567901",
+    "name": "Metformin 500mg",
+    "manufacturer": "USV",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567902",
+    "name": "Atorvastatin 10mg",
+    "manufacturer": "Ranbaxy",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567903",
+    "name": "Omeprazole 20mg",
+    "manufacturer": "Dr Reddys",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234567904",
+    "name": "Digene Syrup",
+    "manufacturer": "Abbott",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567905",
+    "name": "Benadryl Cough Syrup",
+    "manufacturer": "J&J",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567906",
+    "name": "Betadine Ointment",
+    "manufacturer": "Win-Medicare",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234567907",
+    "name": "Soframycin Cream",
+    "manufacturer": "Aventis",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234567908",
+    "name": "ORS Powder",
+    "manufacturer": "Electral",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234567909",
+    "name": "Insulin Glargine",
+    "manufacturer": "Sanofi",
+    "form": "injection"
+  },
+  {
+    "barcode": "8901234567910",
+    "name": "Paracetamol 650mg",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567911",
+    "name": "Ibuprofen 400mg",
+    "manufacturer": "Abbott",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567912",
+    "name": "Aspirin 75mg",
+    "manufacturer": "Bayer",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567913",
+    "name": "Vitamin D3 60000 IU",
+    "manufacturer": "Mankind",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234567914",
+    "name": "Calcium + D3",
+    "manufacturer": "Abbott",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567915",
+    "name": "Calpol 120mg Syrup",
+    "manufacturer": "GSK",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567916",
+    "name": "Calpol 250mg Syrup",
+    "manufacturer": "GSK",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567917",
+    "name": "Calpol 500mg Tablet",
+    "manufacturer": "GSK",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567918",
+    "name": "Calpol 650mg Tablet",
+    "manufacturer": "GSK",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567919",
+    "name": "Crocin 120 Syrup",
+    "manufacturer": "GSK",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567920",
+    "name": "Crocin 240 Syrup",
+    "manufacturer": "GSK",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567921",
+    "name": "Crocin Advance 500mg",
+    "manufacturer": "GSK",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567922",
+    "name": "Dolo 250 Suspension",
+    "manufacturer": "Micro Labs",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567923",
+    "name": "Dolo 500 Tablet",
+    "manufacturer": "Micro Labs",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567924",
+    "name": "Meftal-P Suspension",
+    "manufacturer": "Blue Cross",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567925",
+    "name": "Meftal-P DS Syrup",
+    "manufacturer": "Blue Cross",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567926",
+    "name": "Meftal-P 250 Tablet",
+    "manufacturer": "Blue Cross",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567927",
+    "name": "Meftal Spas Tablet",
+    "manufacturer": "Blue Cross",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567928",
+    "name": "Flexon Suspension",
+    "manufacturer": "Aristo",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567929",
+    "name": "P-250 Syrup",
+    "manufacturer": "Cipla",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567930",
+    "name": "Pacimol Syrup",
+    "manufacturer": "Alkem",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567931",
+    "name": "Babygesic Drops",
+    "manufacturer": "Blue Cross",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234567932",
+    "name": "Sumo Tablet",
+    "manufacturer": "Alkem",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567933",
+    "name": "Nise Tablet",
+    "manufacturer": "Dr Reddys",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567934",
+    "name": "Hifenac-P Tablet",
+    "manufacturer": "Intas",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567935",
+    "name": "Zerodol-P Tablet",
+    "manufacturer": "Ipca",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567936",
+    "name": "Zerodol-SP Tablet",
+    "manufacturer": "Ipca",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567937",
+    "name": "Brufen 400mg",
+    "manufacturer": "Abbott",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567938",
+    "name": "Brufen 600mg",
+    "manufacturer": "Abbott",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567939",
+    "name": "Voveran SR 75",
+    "manufacturer": "Novartis",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567940",
+    "name": "Voveran SR 100",
+    "manufacturer": "Novartis",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567941",
+    "name": "Enzoheal Tablet",
+    "manufacturer": "Mankind",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567942",
+    "name": "Etorica 90mg",
+    "manufacturer": "Zuventus",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567943",
+    "name": "Colicaid Drops",
+    "manufacturer": "Meyer Organics",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234567944",
+    "name": "Colicaid Syrup",
+    "manufacturer": "Meyer Organics",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567945",
+    "name": "Bonnisan Drops",
+    "manufacturer": "Himalaya",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234567946",
+    "name": "Bonnisan Syrup",
+    "manufacturer": "Himalaya",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567947",
+    "name": "Woodwards Gripe Water",
+    "manufacturer": "Temptation Foods",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567948",
+    "name": "Aptivate Syrup",
+    "manufacturer": "Lupin",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567949",
+    "name": "Emeset Syrup",
+    "manufacturer": "Cadila",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567950",
+    "name": "Domstal Suspension",
+    "manufacturer": "Torrent",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567951",
+    "name": "Ondem Syrup",
+    "manufacturer": "Alkem",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567952",
+    "name": "Ondem MD Tablet",
+    "manufacturer": "Alkem",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567953",
+    "name": "Emeset MD Tablet",
+    "manufacturer": "Cadila",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567954",
+    "name": "Enterogermina Oral Suspension",
+    "manufacturer": "Sanofi",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567955",
+    "name": "Econorm Sachet",
+    "manufacturer": "Dr Reddys",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234567956",
+    "name": "Smuth Granules",
+    "manufacturer": "Abbott",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234567957",
+    "name": "Eldoper Capsule",
+    "manufacturer": "RPG Life",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234567958",
+    "name": "Zifi 100 Dry Syrup",
+    "manufacturer": "FDC",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567959",
+    "name": "Zifi 200 Tablet",
+    "manufacturer": "FDC",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567960",
+    "name": "Moxclav Dry Syrup",
+    "manufacturer": "Sun Pharma",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567961",
+    "name": "Moxclav 625 Tablet",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567962",
+    "name": "Augmentin Dry Syrup",
+    "manufacturer": "GSK",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567963",
+    "name": "Augmentin 625 Duo",
+    "manufacturer": "GSK",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567964",
+    "name": "Clavam Dry Syrup",
+    "manufacturer": "Alkem",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567965",
+    "name": "Clavam 625 Tablet",
+    "manufacturer": "Alkem",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567966",
+    "name": "Azithral Liquid 200",
+    "manufacturer": "Alembic",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567967",
+    "name": "Azee 500 Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567968",
+    "name": "Taxim-O Dry Syrup",
+    "manufacturer": "Alkem",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567969",
+    "name": "Taxim-O 200 Tablet",
+    "manufacturer": "Alkem",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567970",
+    "name": "Monocef-O Dry Syrup",
+    "manufacturer": "Aristo",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567971",
+    "name": "Monocef-O 200 Tablet",
+    "manufacturer": "Aristo",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567972",
+    "name": "Cefixime 200mg",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567973",
+    "name": "Cifran 500 Tablet",
+    "manufacturer": "Ranbaxy",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567974",
+    "name": "Ciplox 500 Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567975",
+    "name": "Oflox 200 Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567976",
+    "name": "Levoflox 500 Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567977",
+    "name": "Metrogyl 400 Tablet",
+    "manufacturer": "J&J",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567978",
+    "name": "Tiniba 500 Tablet",
+    "manufacturer": "Abbott",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567979",
+    "name": "Doxy-1 L-Dr Forte",
+    "manufacturer": "Aristo",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234567980",
+    "name": "Norflox 400 Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567981",
+    "name": "Norflox-TZ Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567982",
+    "name": "Alex Junior Cough Syrup",
+    "manufacturer": "Pfizer",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567983",
+    "name": "Alex Syrup",
+    "manufacturer": "Pfizer",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567984",
+    "name": "Ascoril D Syrup",
+    "manufacturer": "Glenmark",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567985",
+    "name": "Ascoril LS Syrup",
+    "manufacturer": "Glenmark",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567986",
+    "name": "Ascoril D Tablet",
+    "manufacturer": "Glenmark",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567987",
+    "name": "Cheston Cold Syrup",
+    "manufacturer": "Cipla",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567988",
+    "name": "Cheston Cold Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567989",
+    "name": "T-Minic Syrup",
+    "manufacturer": "Centaur",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567990",
+    "name": "T-Minic Tablet",
+    "manufacturer": "Centaur",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567991",
+    "name": "Sinarest AF Drops",
+    "manufacturer": "Centaur",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234567992",
+    "name": "Sinarest Tablet",
+    "manufacturer": "Centaur",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567993",
+    "name": "Sinarest Plus Syrup",
+    "manufacturer": "Centaur",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234567994",
+    "name": "Otrivin Pediatric Drops",
+    "manufacturer": "GSK",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234567995",
+    "name": "Otrivin Adult Nasal Drops",
+    "manufacturer": "GSK",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234567996",
+    "name": "Nasivion Pediatric Drops",
+    "manufacturer": "Merck",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234567997",
+    "name": "Nasivion Adult Drops",
+    "manufacturer": "Merck",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234567998",
+    "name": "Montair 4 Chewable",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234567999",
+    "name": "Montair 5 Chewable",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568000",
+    "name": "Montair 10 Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568001",
+    "name": "Levocet M Tablet",
+    "manufacturer": "Mankind",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568002",
+    "name": "Okacet Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568003",
+    "name": "Allegra M Tablet",
+    "manufacturer": "Sanofi",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568004",
+    "name": "Avil 25 Tablet",
+    "manufacturer": "Sanofi",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568005",
+    "name": "Avil 50 Tablet",
+    "manufacturer": "Sanofi",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568006",
+    "name": "D Cold Total Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568007",
+    "name": "Vicks Action 500 Advanced",
+    "manufacturer": "P&G",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568008",
+    "name": "Honitus Syrup",
+    "manufacturer": "Dabur",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568009",
+    "name": "Grilinctus BM Syrup",
+    "manufacturer": "Franco-Indian",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568010",
+    "name": "Chericof Syrup",
+    "manufacturer": "Sun Pharma",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568011",
+    "name": "Benadryl DR Syrup",
+    "manufacturer": "J&J",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568012",
+    "name": "Asthalin Syrup",
+    "manufacturer": "Cipla",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568013",
+    "name": "Asthalin Inhaler",
+    "manufacturer": "Cipla",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568014",
+    "name": "Levolin Syrup",
+    "manufacturer": "Cipla",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568015",
+    "name": "Levolin Inhaler",
+    "manufacturer": "Cipla",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568016",
+    "name": "Budecort Respules 0.5mg",
+    "manufacturer": "Cipla",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568017",
+    "name": "Duolin Respules",
+    "manufacturer": "Cipla",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568018",
+    "name": "Seroflo 125 Inhaler",
+    "manufacturer": "Cipla",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568019",
+    "name": "Seroflo 250 Inhaler",
+    "manufacturer": "Cipla",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568020",
+    "name": "Foracort 200 Inhaler",
+    "manufacturer": "Cipla",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568021",
+    "name": "Foracort 400 Inhaler",
+    "manufacturer": "Cipla",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568022",
+    "name": "Duolin Inhaler",
+    "manufacturer": "Cipla",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568023",
+    "name": "Omnacortil Oral Solution",
+    "manufacturer": "Macleods",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568024",
+    "name": "Betnesol Drops",
+    "manufacturer": "GSK",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234568025",
+    "name": "Zincovit Syrup",
+    "manufacturer": "Apex Laboratories",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568026",
+    "name": "Zincofer Liquid",
+    "manufacturer": "Apex Laboratories",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568027",
+    "name": "Bevon Syrup",
+    "manufacturer": "Zuventus",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568028",
+    "name": "Bevon Capsule",
+    "manufacturer": "Zuventus",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568029",
+    "name": "Shelcal Kid Tablet",
+    "manufacturer": "Torrent",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568030",
+    "name": "Shelcal 500 Tablet",
+    "manufacturer": "Torrent",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568031",
+    "name": "Limcee Kid Syrup",
+    "manufacturer": "Abbott",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568032",
+    "name": "Limcee 500mg",
+    "manufacturer": "Abbott",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568033",
+    "name": "Evion 400 Capsule",
+    "manufacturer": "Merck",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568034",
+    "name": "Becosules Capsule",
+    "manufacturer": "Pfizer",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568035",
+    "name": "Supradyn Tablet",
+    "manufacturer": "Bayer",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568036",
+    "name": "Revital H Capsule",
+    "manufacturer": "Sun Pharma",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568037",
+    "name": "Neurobion Forte Tablet",
+    "manufacturer": "Merck",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568038",
+    "name": "Uprise D3 60000 IU",
+    "manufacturer": "Alkem",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568039",
+    "name": "Calcirol Sachet",
+    "manufacturer": "Cadila",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568040",
+    "name": "Gemcal Capsule",
+    "manufacturer": "Alkem",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568041",
+    "name": "Osteo-D3 Tablet",
+    "manufacturer": "Mankind",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568042",
+    "name": "Folvite 5mg",
+    "manufacturer": "Pfizer",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568043",
+    "name": "Folvite MB Capsule",
+    "manufacturer": "Pfizer",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568044",
+    "name": "Orofer XT Tablet",
+    "manufacturer": "Emcure",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568045",
+    "name": "Orofer XT Syrup",
+    "manufacturer": "Emcure",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568046",
+    "name": "Livogen Z Capsule",
+    "manufacturer": "Merck",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568047",
+    "name": "Livogen Syrup",
+    "manufacturer": "Merck",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568048",
+    "name": "Ferium XT Tablet",
+    "manufacturer": "Emcure",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568049",
+    "name": "Autrin Capsule",
+    "manufacturer": "Abbott",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568050",
+    "name": "Bepanthen Baby Cream",
+    "manufacturer": "Bayer",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568051",
+    "name": "Vicks BabyRub",
+    "manufacturer": "P&G",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568052",
+    "name": "Atogla Lotion",
+    "manufacturer": "Micro Labs",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568053",
+    "name": "Candid-B Cream",
+    "manufacturer": "Glenmark",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568054",
+    "name": "Canesten Cream",
+    "manufacturer": "Bayer",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568055",
+    "name": "Clotrimazole Cream",
+    "manufacturer": "Cipla",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568056",
+    "name": "Quadriderm Cream",
+    "manufacturer": "Abbott",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568057",
+    "name": "Quadriderm RF Cream",
+    "manufacturer": "Abbott",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568058",
+    "name": "Betnovate-N Cream",
+    "manufacturer": "GSK",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568059",
+    "name": "Betnovate-C Cream",
+    "manufacturer": "GSK",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568060",
+    "name": "Lobate-GM Cream",
+    "manufacturer": "Abbott",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568061",
+    "name": "T-Bact Ointment",
+    "manufacturer": "GSK",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568062",
+    "name": "Neosporin Ointment",
+    "manufacturer": "GSK",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568063",
+    "name": "Fucidin Cream",
+    "manufacturer": "Sun Pharma",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568064",
+    "name": "Mupirocin Ointment",
+    "manufacturer": "Glenmark",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568065",
+    "name": "Burnol Cream",
+    "manufacturer": "Sanofi",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568066",
+    "name": "Moov Pain Relief Gel",
+    "manufacturer": "Emami",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568067",
+    "name": "Volini Gel",
+    "manufacturer": "Sanofi",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568068",
+    "name": "Iodex Ultra Gel",
+    "manufacturer": "GSK",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568069",
+    "name": "Tiger Balm Red",
+    "manufacturer": "Haw Par",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568070",
+    "name": "D-Worm Suspension",
+    "manufacturer": "Cipla",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568071",
+    "name": "Zentel Suspension",
+    "manufacturer": "GSK",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568072",
+    "name": "Zentel 400 Tablet",
+    "manufacturer": "GSK",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568073",
+    "name": "Bandy Suspension",
+    "manufacturer": "Mankind",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568074",
+    "name": "O2 Suspension",
+    "manufacturer": "Medley",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568075",
+    "name": "Electral Powder",
+    "manufacturer": "FDC",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568076",
+    "name": "Enerzal Powder",
+    "manufacturer": "FDC",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568077",
+    "name": "Prolyte ORS",
+    "manufacturer": "Cipla",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568078",
+    "name": "Pantocid D Capsule",
+    "manufacturer": "Sun Pharma",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568079",
+    "name": "Pan-D Capsule",
+    "manufacturer": "Alkem",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568080",
+    "name": "Omez D Capsule",
+    "manufacturer": "Dr Reddys",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568081",
+    "name": "Omez 20 Capsule",
+    "manufacturer": "Dr Reddys",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568082",
+    "name": "Rantac 150 Tablet",
+    "manufacturer": "J&J",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568083",
+    "name": "Aciloc 150 Tablet",
+    "manufacturer": "Cadila",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568084",
+    "name": "Gelusil Tablet",
+    "manufacturer": "Pfizer",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568085",
+    "name": "Eno Fruit Salt",
+    "manufacturer": "GSK",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568086",
+    "name": "Pudin Hara Pearl",
+    "manufacturer": "Dabur",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568087",
+    "name": "Dulcolax Tablet",
+    "manufacturer": "Sanofi",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568088",
+    "name": "Cremaffin Plus Syrup",
+    "manufacturer": "Abbott",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568089",
+    "name": "Looz Syrup",
+    "manufacturer": "Intas",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568090",
+    "name": "Duphalac Syrup",
+    "manufacturer": "Abbott",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568091",
+    "name": "Normaxin Tablet",
+    "manufacturer": "Abbott",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568092",
+    "name": "Rifagut 550 Tablet",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568093",
+    "name": "Velgut Capsule",
+    "manufacturer": "Abbott",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568094",
+    "name": "VSL#3 Capsule",
+    "manufacturer": "Dr Reddys",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568095",
+    "name": "Bifilac Capsule",
+    "manufacturer": "Tablets India",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568096",
+    "name": "Rabekind Plus Capsule",
+    "manufacturer": "Mankind",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568097",
+    "name": "Rabekind 20 Tablet",
+    "manufacturer": "Mankind",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568098",
+    "name": "Pan 20 Tablet",
+    "manufacturer": "Alkem",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568099",
+    "name": "Pantop 20 Tablet",
+    "manufacturer": "Aristo",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568100",
+    "name": "Pantocid 40 Tablet",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568101",
+    "name": "Razo-D Capsule",
+    "manufacturer": "Dr Reddys",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568102",
+    "name": "Razo 20 Tablet",
+    "manufacturer": "Dr Reddys",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568103",
+    "name": "Ecosprin 75 Tablet",
+    "manufacturer": "USV",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568104",
+    "name": "Ecosprin 150 Tablet",
+    "manufacturer": "USV",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568105",
+    "name": "Ecosprin AV 75",
+    "manufacturer": "USV",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568106",
+    "name": "Clopitab 75 Tablet",
+    "manufacturer": "Lupin",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568107",
+    "name": "Deplatt 75 Tablet",
+    "manufacturer": "Torrent",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568108",
+    "name": "Atorva 10 Tablet",
+    "manufacturer": "Zydus",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568109",
+    "name": "Atorva 20 Tablet",
+    "manufacturer": "Zydus",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568110",
+    "name": "Atorva 40 Tablet",
+    "manufacturer": "Zydus",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568111",
+    "name": "Rosuvas 10 Tablet",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568112",
+    "name": "Rosuvas 20 Tablet",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568113",
+    "name": "Tonact 10 Tablet",
+    "manufacturer": "Lupin",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568114",
+    "name": "Telma 40 Tablet",
+    "manufacturer": "Glenmark",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568115",
+    "name": "Telma 80 Tablet",
+    "manufacturer": "Glenmark",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568116",
+    "name": "Telma AM Tablet",
+    "manufacturer": "Glenmark",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568117",
+    "name": "Amlodip 5 Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568118",
+    "name": "Amlokind 5 Tablet",
+    "manufacturer": "Mankind",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568119",
+    "name": "Stamlo 5 Tablet",
+    "manufacturer": "Dr Reddys",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568120",
+    "name": "Met XL 25 Tablet",
+    "manufacturer": "Ajanta",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568121",
+    "name": "Met XL 50 Tablet",
+    "manufacturer": "Ajanta",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568122",
+    "name": "Metoprolol 25 Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568123",
+    "name": "Concor 5 Tablet",
+    "manufacturer": "Merck",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568124",
+    "name": "Nebicard 5 Tablet",
+    "manufacturer": "Torrent",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568125",
+    "name": "Rosulip 10 Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568126",
+    "name": "Rosulip 20 Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568127",
+    "name": "Losar 50 Tablet",
+    "manufacturer": "Unichem",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568128",
+    "name": "Losar-H Tablet",
+    "manufacturer": "Unichem",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568129",
+    "name": "Olmezest 20 Tablet",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568130",
+    "name": "Cilacar 10 Tablet",
+    "manufacturer": "J&J",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568131",
+    "name": "Glycomet 500 Tablet",
+    "manufacturer": "USV",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568132",
+    "name": "Glycomet 850 Tablet",
+    "manufacturer": "USV",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568133",
+    "name": "Glycomet 1000 Tablet",
+    "manufacturer": "USV",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568134",
+    "name": "Glycomet GP1 Tablet",
+    "manufacturer": "USV",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568135",
+    "name": "Glycomet GP2 Tablet",
+    "manufacturer": "USV",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568136",
+    "name": "Gluformin 500 Tablet",
+    "manufacturer": "Ipca",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568137",
+    "name": "Januvia 100 Tablet",
+    "manufacturer": "MSD",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568138",
+    "name": "Trajenta 5 Tablet",
+    "manufacturer": "Boehringer",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568139",
+    "name": "Diamicron MR 60",
+    "manufacturer": "Servier",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568140",
+    "name": "Glimisave M1 Tablet",
+    "manufacturer": "Eris",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568141",
+    "name": "Glimisave M2 Tablet",
+    "manufacturer": "Eris",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568142",
+    "name": "Insulin Aspart",
+    "manufacturer": "Novo Nordisk",
+    "form": "injection"
+  },
+  {
+    "barcode": "8901234568143",
+    "name": "Insulin Regular",
+    "manufacturer": "Novo Nordisk",
+    "form": "injection"
+  },
+  {
+    "barcode": "8901234568144",
+    "name": "Human Actrapid",
+    "manufacturer": "Novo Nordisk",
+    "form": "injection"
+  },
+  {
+    "barcode": "8901234568145",
+    "name": "Mixtard 30/70",
+    "manufacturer": "Novo Nordisk",
+    "form": "injection"
+  },
+  {
+    "barcode": "8901234568146",
+    "name": "Thyronorm 25mcg",
+    "manufacturer": "Abbott",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568147",
+    "name": "Thyronorm 50mcg",
+    "manufacturer": "Abbott",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568148",
+    "name": "Thyronorm 75mcg",
+    "manufacturer": "Abbott",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568149",
+    "name": "Thyronorm 100mcg",
+    "manufacturer": "Abbott",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568150",
+    "name": "Eltroxin 50mcg",
+    "manufacturer": "GSK",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568151",
+    "name": "Eltroxin 100mcg",
+    "manufacturer": "GSK",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568152",
+    "name": "Ciplox Eye Drops",
+    "manufacturer": "Cipla",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234568153",
+    "name": "Moxif Eye Drops",
+    "manufacturer": "Sun Pharma",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234568154",
+    "name": "Refresh Tears",
+    "manufacturer": "Allergan",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234568155",
+    "name": "Tears Naturale",
+    "manufacturer": "Alcon",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234568156",
+    "name": "Alphagan Eye Drops",
+    "manufacturer": "Allergan",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234568157",
+    "name": "Travatan Eye Drops",
+    "manufacturer": "Alcon",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234568158",
+    "name": "Soliwax Ear Drops",
+    "manufacturer": "Sun Pharma",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234568159",
+    "name": "Waxol Ear Drops",
+    "manufacturer": "Entod",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234568160",
+    "name": "Candid Ear Drops",
+    "manufacturer": "Glenmark",
+    "form": "drops"
+  },
+  {
+    "barcode": "8901234568161",
+    "name": "Erythromycin Eye Ointment",
+    "manufacturer": "Cipla",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568162",
+    "name": "Cyclopam Tablet",
+    "manufacturer": "Indoco",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568163",
+    "name": "Drotin DS Tablet",
+    "manufacturer": "Walter Bushnell",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568164",
+    "name": "M2 Tone Syrup",
+    "manufacturer": "Charak",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568165",
+    "name": "M2 Tone Tablet",
+    "manufacturer": "Charak",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568166",
+    "name": "Urimax D Capsule",
+    "manufacturer": "Cipla",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568167",
+    "name": "Urimax 0.4mg",
+    "manufacturer": "Cipla",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568168",
+    "name": "Tamsulosin 0.4mg",
+    "manufacturer": "Sun Pharma",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568169",
+    "name": "Folvite 5mg Tablet",
+    "manufacturer": "Pfizer",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568170",
+    "name": "Susten 200 Capsule",
+    "manufacturer": "Sun Pharma",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568171",
+    "name": "Duphaston 10mg",
+    "manufacturer": "Abbott",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568172",
+    "name": "Primolut-N Tablet",
+    "manufacturer": "Zydus",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568173",
+    "name": "Saridon Tablet",
+    "manufacturer": "Bayer",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568174",
+    "name": "Disprin Tablet",
+    "manufacturer": "Reckitt",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568175",
+    "name": "Dispirin Tablet",
+    "manufacturer": "Reckitt",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568176",
+    "name": "Dolo-MR Tablet",
+    "manufacturer": "Micro Labs",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568177",
+    "name": "Ultracet Tablet",
+    "manufacturer": "J&J",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568178",
+    "name": "Pregabalin 75mg",
+    "manufacturer": "Sun Pharma",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568179",
+    "name": "Gabapin NT Tablet",
+    "manufacturer": "Intas",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568180",
+    "name": "Gabapentin 300mg",
+    "manufacturer": "Cipla",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568181",
+    "name": "Nucoxia 60 Tablet",
+    "manufacturer": "Zydus",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568182",
+    "name": "Nucoxia 90 Tablet",
+    "manufacturer": "Zydus",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568183",
+    "name": "Tryptomer 10 Tablet",
+    "manufacturer": "Merind",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568184",
+    "name": "Tryptomer 25 Tablet",
+    "manufacturer": "Merind",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568185",
+    "name": "Escitalopram 10mg",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568186",
+    "name": "Sertraline 50mg",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568187",
+    "name": "Clonazepam 0.5mg",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568188",
+    "name": "Fluconazole 150mg",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568189",
+    "name": "Flucos 150 Tablet",
+    "manufacturer": "Glenmark",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568190",
+    "name": "Acivir 400 Tablet",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568191",
+    "name": "Acivir Cream",
+    "manufacturer": "Cipla",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568192",
+    "name": "Valacyclovir 500mg",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568193",
+    "name": "HCQS 200 Tablet",
+    "manufacturer": "Ipca",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568194",
+    "name": "Wysolone 5 Tablet",
+    "manufacturer": "Pfizer",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568195",
+    "name": "Wysolone 10 Tablet",
+    "manufacturer": "Pfizer",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568196",
+    "name": "Dexona Tablet",
+    "manufacturer": "Zydus",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568197",
+    "name": "Dexamethasone 4mg",
+    "manufacturer": "Cipla",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568198",
+    "name": "Himalaya Liv.52 DS",
+    "manufacturer": "Himalaya",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568199",
+    "name": "Himalaya Liv.52 Syrup",
+    "manufacturer": "Himalaya",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568200",
+    "name": "Himalaya Septilin Tablet",
+    "manufacturer": "Himalaya",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568201",
+    "name": "Himalaya Septilin Syrup",
+    "manufacturer": "Himalaya",
+    "form": "syrup"
+  },
+  {
+    "barcode": "8901234568202",
+    "name": "Himalaya Cystone Tablet",
+    "manufacturer": "Himalaya",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568203",
+    "name": "Himalaya Confido Tablet",
+    "manufacturer": "Himalaya",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568204",
+    "name": "Himalaya Tentex Forte",
+    "manufacturer": "Himalaya",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568205",
+    "name": "Dabur Chyawanprash",
+    "manufacturer": "Dabur",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568206",
+    "name": "Dabur Honitus Lozenges",
+    "manufacturer": "Dabur",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568207",
+    "name": "Strepsils Lozenges",
+    "manufacturer": "Reckitt",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568208",
+    "name": "Cofsils Lozenges",
+    "manufacturer": "Cipla",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568209",
+    "name": "Vicks Vaporub",
+    "manufacturer": "P&G",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568210",
+    "name": "Vicks Inhaler",
+    "manufacturer": "P&G",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568211",
+    "name": "Dettol Antiseptic Liquid",
+    "manufacturer": "Reckitt",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568212",
+    "name": "Savlon Antiseptic",
+    "manufacturer": "ITC",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568213",
+    "name": "Betadine Solution",
+    "manufacturer": "Win-Medicare",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568214",
+    "name": "Cipladine Ointment",
+    "manufacturer": "Cipla",
+    "form": "ointment"
+  },
+  {
+    "barcode": "8901234568215",
+    "name": "Cipladine Solution",
+    "manufacturer": "Cipla",
+    "form": "other"
+  },
+  {
+    "barcode": "8901234568216",
+    "name": "Diclofenac Injection",
+    "manufacturer": "Novartis",
+    "form": "injection"
+  },
+  {
+    "barcode": "8901234568217",
+    "name": "Paracetamol Injection",
+    "manufacturer": "Cipla",
+    "form": "injection"
+  },
+  {
+    "barcode": "8901234568218",
+    "name": "Ceftriaxone 1g Injection",
+    "manufacturer": "Alkem",
+    "form": "injection"
+  },
+  {
+    "barcode": "8901234568219",
+    "name": "Pantoprazole 40 Injection",
+    "manufacturer": "Sun Pharma",
+    "form": "injection"
+  },
+  {
+    "barcode": "8901234568220",
+    "name": "Ondansetron Injection",
+    "manufacturer": "Alkem",
+    "form": "injection"
+  },
+  {
+    "barcode": "8901234568221",
+    "name": "Vitamin B12 Injection",
+    "manufacturer": "Abbott",
+    "form": "injection"
+  },
+  {
+    "barcode": "8901234568222",
+    "name": "Tetanus Toxoid Injection",
+    "manufacturer": "Serum Institute",
+    "form": "injection"
+  },
+  {
+    "barcode": "8901234568223",
+    "name": "Telma-H Tablet",
+    "manufacturer": "Glenmark",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568224",
+    "name": "Telma-AMH Tablet",
+    "manufacturer": "Glenmark",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568225",
+    "name": "Telma-Beta Tablet",
+    "manufacturer": "Glenmark",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568226",
+    "name": "Amlokind-AT Tablet",
+    "manufacturer": "Mankind",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568227",
+    "name": "Olmesar 20 Tablet",
+    "manufacturer": "Macleods",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568228",
+    "name": "Olmesar-H Tablet",
+    "manufacturer": "Macleods",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568229",
+    "name": "Revelol 25 Tablet",
+    "manufacturer": "Ipca",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568230",
+    "name": "Revelol 50 Tablet",
+    "manufacturer": "Ipca",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568231",
+    "name": "Telvas 40 Tablet",
+    "manufacturer": "Aristo",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568232",
+    "name": "Telvas-H Tablet",
+    "manufacturer": "Aristo",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568233",
+    "name": "Aztor 10 Tablet",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568234",
+    "name": "Aztor 20 Tablet",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568235",
+    "name": "Storvas 10 Tablet",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568236",
+    "name": "Storvas 20 Tablet",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568237",
+    "name": "Crestor 10 Tablet",
+    "manufacturer": "AstraZeneca",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568238",
+    "name": "Crestor 20 Tablet",
+    "manufacturer": "AstraZeneca",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568239",
+    "name": "Ecosprin Gold 10",
+    "manufacturer": "USV",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568240",
+    "name": "Ecosprin Gold 20",
+    "manufacturer": "USV",
+    "form": "capsule"
+  },
+  {
+    "barcode": "8901234568241",
+    "name": "Clopilet 75 Tablet",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568242",
+    "name": "Prasita 10 Tablet",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568243",
+    "name": "Prolomet XL 25",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568244",
+    "name": "Prolomet XL 50",
+    "manufacturer": "Sun Pharma",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568245",
+    "name": "Cilnidipine 10mg",
+    "manufacturer": "Mankind",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568246",
+    "name": "Amlong 5 Tablet",
+    "manufacturer": "Micro Labs",
+    "form": "tablet"
+  },
+  {
+    "barcode": "8901234568247",
+    "name": "Amlong-AT Tablet",
+    "manufacturer": "Micro Labs",
+    "form": "tablet"
+  }
+]

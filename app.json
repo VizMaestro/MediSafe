@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "MediSafe",
+    "slug": "medisafe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "medisafe",
+    "android": {
+      "allowBackup": false,
+      "package": "com.medisafe.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.medisafe.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "To scan medicine barcodes and capture prescription photos",
+        "NSFaceIDUsageDescription": "To securely lock your medicine data",
+        "NSPhotoLibraryUsageDescription": "To import prescription photos"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {}
+      ],
+      [
+        "expo-notifications",
+        {}
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow MediSafe to use camera"
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
